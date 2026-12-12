@@ -1,0 +1,15 @@
+{
+  "name": "json-xml-protobuf-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Comparison of JSON, XML and Protobuf serialization",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "protobufjs": "^8.8.1",
+    "xml-js": "^1.6.11"
+  }
+}
